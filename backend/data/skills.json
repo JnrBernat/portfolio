@@ -1,0 +1,13 @@
+[
+  { "domain": "fullstack", "category": "Languages",   "items": ["JavaScript", "Python", "SQL","Dart","HTML", "CSS"] },
+  { "domain": "fullstack", "category": "Frameworks",  "items": ["React", "Node.js", "Express", "Next.js","Tailwind", "Bootstrap"] },
+  { "domain": "fullstack", "category": "Databases",   "items": ["PostgreSQL", "MongoDB", "MySQL"] },
+  { "domain": "fullstack", "category": "Tools",       "items": ["Git", "Docker","Anaconda", "ParaView"] },
+
+  { "domain": "cyber", "category": "Penetration Testing", "items": ["Metasploit", "Burp Suite", "Nmap", "SQLmap", "Nikto"] },
+  { "domain": "cyber", "category": "Web Security",        "items": ["XSS", "SQLi", "CSRF", "SSRF", "OWASP Top 10"] },
+  { "domain": "cyber", "category": "Recon & OSINT",       "items": ["Shodan", "Maltego", "theHarvester"] },
+  { "domain": "cyber", "category": "Network Security",    "items": ["Wireshark", "tcpdump", "Snort", "Netcat", "Zeek"] },
+  { "domain": "cyber", "category": "Exploit Dev",         "items": ["GDB", "pwntools", "Ghidra"] },
+  { "domain": "cyber", "category": "CTF & Crypto",        "items": ["CyberChef", "Hashcat", "John the Ripper"] }
+]

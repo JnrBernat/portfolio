@@ -1,0 +1,56 @@
+{
+  "experience": [
+    {
+      "role": "Lead Digital Transformation Associate",
+      "company": "Baker Tilly Digital ",
+      "period": "2024 – Present",
+      "bullets": [
+        " Lead end-to-end digital transformation initiatives by designing and delivering scalable software solutions aligned with business objectives and user needs.",
+        "Integrate AI and machine learning capabilities into systems to enhance automation, data-driven decision-making, and operational efficiency.",
+        "Implement DevSecOps practices by embedding security into CI/CD pipelines, ensuring continuous integration, testing, and secure deployment of applications.",
+        "Develop and enforce secure architecture and compliance standards, safeguarding systems against vulnerabilities while meeting regulatory and organizational security requirements." ]
+    },
+    {
+      "role": "Junior Developer || Risk Analyst",
+      "company": "Baker Tilly Central Africa",
+      "period": "2022 – 2024",
+      "bullets": [
+        "Monitor systems and networks for security threats, analyze alerts, and support incident response activities to identify and mitigate vulnerabilities.",
+        "Assist in developing and maintaining secure applications by applying secure coding practices and participating in code reviews and testing.",
+        "Support vulnerability assessments and penetration testing activities, documenting findings and recommending remediation actions.",
+        "Collaborate with cross-functional teams to implement security controls, automate basic security tasks, and improve overall system resilience."
+      ]
+    }
+  ],
+  "education": [
+   {
+      "degree": "MSc CyberSecurity",
+      "school": "Katz University",
+      "period": "Aug 2025 – Dec 2026",
+      "note": "Relevant courses: Data Communications and Networking, Secure Operating Systems,CyberSecurity Audit and Assessments, Digital Forensics."
+    }
+    ,
+    {
+      "degree": "Btech in Information Technology",
+      "school": "Harare Institute of Security",
+      "period": "Aug 2020 – May 2024",
+      "note": "Relevant coursework:  Data Structures and Algorithms, Databases, Software Engineering, Artificial Intelligence, Data Science, Human & Computer Interaction, Network and Server Administration "
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Practical Junior Penetration Tester",
+      "issuer": "TCM Security",
+      "year": "2024",
+      "badgeUrl": "/badges/PJPT.png",
+      "credentialUrl": "https://certified.tcm-sec.com/f641dcbb-4bab-4c2e-bb1a-b8f86545ce4e?key=cb77748a1202522ee3460e90619a4924c224e95e5aca5ad6a84435fe8ee7cb48#acc.ilJnwOZf"
+    },
+    {
+      "name": "CySA+",
+      "issuer": "Comptia",
+      "year": "Ongoing",
+      "badgeUrl": "/badges/CySA.png",
+      "credentialUrl": "#"
+    }
+  ]
+}

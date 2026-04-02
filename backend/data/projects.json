@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "CountEM",
+    "description": "A full-stack cattle counting solution , utilising object detection, orthomosaics and deduplication techniques .The solution leverages a YOLOv11 model , achieving 91% detection accuracy on drone images. The system also leverages kniting , stiching together overlaping images to avoid duplication",
+    "tech": ["React", "FastAPI", "YOLOv11", "PostGres"],
+    "github": "https://github.com/JnrBernat/CountEM",
+    "live": "https://project-one.vercel.app",
+    "featured": true,
+    "private": true,
+    "image": null
+  },
+  {
+    "id": 2,
+    "title": "IntelliGuard",
+    "description": "Next-Generation Identity & Access Management Platform Executive Summary IntelliGuard IAM is a cutting-edge Identity and Access Management solution built on a modern technology stack combining ReactJS frontend, Django backend, and MySQL database",
+    "tech": ["Django", "React", "Docker", "PostGres"],
+    "github": "https://github.com/JnrBernat/Intelli-Guard",
+    "live": null,
+    "featured": true,
+    "private": false,
+    "image": null
+  },
+  {
+    "id": 3,
+    "title": "Malsiffier",
+    "description": "Filess Malware analysis tool , utilising AI for memory,traffic logs, program and heuristic data analytics for detection. The solution has a React based UI and a Django + MySQL powered backend .",
+    "tech": ["React", "Django", "MySQL"],
+    "github": "https://github.com/JnrBernat/Malsiffier1.0",
+    "live": null,
+    "featured": false,
+    "private": true,
+    "image": null
+  },
+  {
+    "id": 4,
+    "title": "Receipt Capture",
+    "description": "An OpenCV based image recognition solution , focusing on receipts capturing. The model is a core functionality to a Fintech Solutions automating accounting processes",
+    "tech": ["Python", "React", "MySQL"],
+    "github": "https://github.com/JnrBernat/Receipt-Capture",
+    "live": null,
+    "featured": false,
+    "private": true,
+    "image": null
+  },
+  {
+    "id": 5,
+    "title": "X-Prioritize",
+    "description": "An email analysis sandbox ,utilising AI to analyse, detect, prioritize and quarantine mail traffic .",
+    "tech": ["Django", "React", "PostGres"],
+    "github": "https://github.com/JnrBernat/X-Prioritize",
+    "live": null,
+    "featured": false,
+    "private": true,
+    "image": null
+  }
+]
